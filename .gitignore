@@ -2,3 +2,4 @@
 *.tar.gz
 dataset/
 __pycache__/
+!GRUPO_N/Grupo_N_Output_Baseline.zip
